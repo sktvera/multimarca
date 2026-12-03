@@ -5,6 +5,9 @@ Fuente de verdad del proyecto. Actualizar cuando cambie una decisión.
 ## Qué es
 E-commerce multimarca (ropa, relojes, joyas, zapatos, bolsos, accesorios) con dos tipos de cliente: detal y distribuidor. Proyecto creado 2026-12-02; base tomada de los patrones de `Dev/ecomerce-vg` (JDveraGO) y `Dev/ecommerce-platform VIARO`: carrito en localStorage, COP con `Intl`, URLs en español, pedido por correo/WhatsApp mientras no haya backend.
 
+## Publicación
+Demo en GitHub Pages: https://sktvera.github.io/multimarca/ (repo público sktvera/multimarca, publicado 2026-12-02 con autorización del usuario). Push a `main` = nueva publicación.
+
 ## Decisiones
 - D-01 Stack: React + Vite + TS + Tailwind v4 + estructura shadcn (lo exige el componente del perchero).
 - D-02 Perchero de portada con ilustraciones del componente, no fotos: las fotos de stock no son recortes PNG de 200 × 310 con frente/espalda/lado.

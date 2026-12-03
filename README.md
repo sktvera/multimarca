@@ -4,6 +4,10 @@ Tienda en línea multimarca: ropa, relojes, joyas, zapatos, bolsos y accesorios 
 
 > Catálogo, marcas, precios, mínimos y datos de contacto son **de ejemplo**. Ver `BRAIN.md → Pendientes`.
 
+## Publicación
+
+GitHub Pages: https://sktvera.github.io/multimarca/ (repo `sktvera/multimarca`, público). Cada push a `main` compila y publica con `.github/workflows/pages.yml` (usa `BASE_PATH=/multimarca/` y copia `index.html` a `404.html` para las rutas de la SPA).
+
 ## Stack
 
 React 19 + Vite + TypeScript + Tailwind CSS v4, con estructura shadcn/ui (`components.json`, alias `@/`, componentes en `src/components/ui`). Íconos: lucide-react. Animación de la estantería: motion. Rutas: react-router-dom.
