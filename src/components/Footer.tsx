@@ -31,8 +31,12 @@ export function Footer() {
           </ul>
         </div>
       </div>
-      <div className="border-t border-border px-4 py-5 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} {site.name}. Catálogo, marcas y precios de ejemplo.
+      <div className="flex flex-col items-center justify-between gap-2 border-t border-border px-4 py-5 text-center text-xs text-muted-foreground sm:flex-row sm:px-6">
+        <p>© {new Date().getFullYear()} {site.name}. Catálogo, marcas y precios de ejemplo.</p>
+        <p>
+          Desarrollado por{' '}
+          <a href="https://www.sktsoluciones.com" target="_blank" rel="noopener noreferrer" className="font-medium text-foreground underline-offset-4 hover:underline">SKT Soluciones</a>
+        </p>
       </div>
     </footer>
   )
